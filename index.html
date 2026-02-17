@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- declare character set as unicode 8-bit -->
+    <meta charset="utf-8">
+    <!-- include meta viewport element -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CS50B Week 6 Example</title>
+    <!-- FIRST: load the bootstrap stylesheet from CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- SECOND: load your own custom css file last so your rules override default bootstrap rules -->
+    <link href="style.css" rel="stylesheet">
+  </head>
+  <body>
+    <main class="container-fluid">
+      <h1>My Page Heading</h1>
+      <p><a href="accordion-css-vars.html">Link to CSS Variables example</a></p>
+      <p><a href="carousel-of-cards.html">Link to Carousel of Cards example</a></p>
+      
+      <div class="row">
+        <section class="col-6">
+          <h2>Complete this form!</h2>
+          <!-- form opening tag needs method + action attributes to be submittable to a server -->
+          <form method="POST" action="https://formspree.io/f/xleqbkze">
+            <div class="mb-3">
+              <label for="email_address" class="form-label">Email address<span class="text-danger">*</span></label>
+              <!-- web browsers ONLY submit user-entered data for form controls that
+                   have a name attribute value -->
+              <input type="email" class="form-control form-control-lg" name="email_address" id="email_address" placeholder="enter your email here" required>
+            </div>
+            <div class="mb-3">
+              <label for="comments" class="form-label">Comments</label>
+              <textarea class="form-control" name="comments" id="comments" rows="5"></textarea>
+            </div>
+            <div class="mb-3">
+              <label for="favorite_animal" class="form-label">Favorite Animal</label>
+              <select class="form-select" id="favorite_animal" name="favorite_animal" aria-label="Choose an animal" aria-describedby="favorite_animal_help">
+                <option selected>Pick an animal</option>
+                <option value="cat">Cat</option>
+                <option value="dog">Dog</option>
+                <option value="rabbit">Rabbit</option>
+              </select>
+              <div class="form-text" id="favorite_animal_help">Please pick an animal using the drop-down.</div>
+            </div>
+            <div class="mb-3">
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" value="Happy" id="state_happy" name="state_happy" checked>
+                <label class="form-check-label" for="state_happy">
+                  I am happy!
+                </label>
+              </div>
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" value="Sad" id="state_sad" name="state_sad">
+                <label class="form-check-label" for="state_sad">
+                  Feeling a bit sad...
+                </label>
+              </div>
+            </div>
+            <div class="mb-3">
+              <div class="form-check">
+                <input class="form-check-input" type="radio" value="Happy" id="weather_outside1" name="weather">
+                <label class="form-check-label" for="weather_outside1">
+                  Sunny
+                </label>
+              </div>
+              <div class="form-check">
+                <input class="form-check-input" type="radio" value="Sad" id="weather_outside2" name="weather">
+                <label class="form-check-label" for="weather_outside2">
+                  Cloudy
+                </label>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary mb-3">Submit form</button>
+            <p><span class="text-danger">*</span> Required field.</p>
+          </form>
+        </section>
+        <aside class="col-6">
+          <!-- form opening tag needs method + action attributes to be submittable to a server -->
+          <form method="POST" action="https://formspree.io/f/mnqydbyv">
+            <div class="mb-3 row">
+              <label for="email_address2" class="form-label col-sm-3">Email address</label>
+              <!-- web browsers ONLY submit user-entered data for form controls that
+                   have a name attribute value -->
+              <div class="col-sm-9">
+                <input type="email" class="form-control" name="email_address2" id="email_address2" placeholder="enter your email here" required>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary mb-3">Submit form</button>
+          </form>
+        </aside>
+      </div>
+      <div class="row">
+        <section class="col-12">
+          <div class="card card-style1" style="width: 18rem;">
+            <img src="cat.jpg" class="card-img-top" alt="a cat">
+            <div class="card-body">
+              <h5 class="card-title">Card title</h5>
+              <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+              <a href="#" class="btn btn-primary">Go somewhere</a>
+            </div>
+          </div>
+          <div class="card" style="width: 18rem;">
+            <img src="cat.jpg" class="card-img-top" alt="a cat">
+            <div class="card-body">
+              <h5 class="card-title">Card title</h5>
+              <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+              <a href="#" class="btn btn-primary">Go somewhere</a>
+            </div>
+          </div>
+          <ul class="list-group list-shop">
+            <li class="list-group-item">An item</li>
+            <li class="list-group-item">A second item</li>
+            <li class="list-group-item">A third item</li>
+            <li class="list-group-item">A fourth item</li>
+            <li class="list-group-item">And a fifth one</li>
+          </ul>
+        </section>
+        <section class="col-12">
+          <ul class="list-group">
+            <li class="list-group-item">An item</li>
+            <li class="list-group-item">A second item</li>
+            <li class="list-group-item">A third item</li>
+            <li class="list-group-item">A fourth item</li>
+            <li class="list-group-item">And a fifth one</li>
+          </ul>
+        </section>
+      </div>
+    </main>
+
+    <!-- load the bootstrap bundle JavaScript library from CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>

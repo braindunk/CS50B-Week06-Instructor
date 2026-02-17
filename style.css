@@ -1,0 +1,59 @@
+/* define some css custom properties aka css variables */
+/* define a rule with :root as selector to allow all our custom css props to be available in other rules */
+:root {
+  --bs-body-font-family: Impact;
+  --bs-body-color: purple;
+  --bs-body-bg: rgba(0,0,255,0.1);
+}
+
+/* as long as your css rule loads AFTER the bootstrap rule, you can create another
+   rule with the same selector to modify or over ride bootstrap's rule declaration */
+
+/* list group */
+.list-group {
+  border-radius: 0px;
+}
+
+.list-group-item {
+  background-color: pink;
+}
+
+/* card */
+
+.card-style1 {
+  border-radius: 20px;
+  border:4px double rgba(0,0,0,0.25);
+}
+.card-style1 .card-img, 
+.card-style1 .card-img-top {
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+}
+.card-style1 .card-body {
+  background-color: black;
+  color: white;
+}
+
+/* extending list group for shop list */
+.list-shop {
+  border-radius: 20px;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+.list-shop .list-group-item {
+  color: green;
+  background-color: yellow;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+/* anything smaller than 576px we just write the rule outside a media query */
+.container-fluid {
+  width: 90%;
+}
+
+@media screen and (min-width: 768px) {
+  .container-fluid {
+    width: 95%;
+  }
+}
